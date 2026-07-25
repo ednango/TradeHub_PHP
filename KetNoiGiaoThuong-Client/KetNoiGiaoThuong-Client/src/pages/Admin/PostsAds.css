@@ -1,0 +1,87 @@
+/* ====== OVERVIEW BOX ====== */
+.overview-box {
+  background: #fff;
+  padding: 22px 28px;
+  margin: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.overview-label {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.overview-value {
+  font-size: 34px;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+/* ====== FILTER BUTTONS ====== */
+.filter-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #f7f7f7;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.25s ease;
+}
+
+.filter-btn:hover {
+  background: #eaeaea;
+}
+
+.filter-btn.active {
+  background: #246bfd;
+  color: white;
+  border-color: #246bfd;
+}
+
+.export-btn {
+  padding: 8px 16px;
+  background: #f2f2f2;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.export-btn:hover {
+  background: #e7e7e7;
+}
+
+/* ====== CHART AREA ====== */
+.chart-wrapper {
+  padding: 20px;
+}
+
+/* ====== DARK MODE CHART BOX ====== */
+.chart-container {
+  background: #1e1e1e !important; /* Giữ Dark Mode */
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.3);
+  height: 500px; /* tăng độ cao */
+  width: 100%; /* full width */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #f5f5f5; /* text sáng */
+}
+
+/* canvas chiếm toàn bộ container */
+.chart-container canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
